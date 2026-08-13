@@ -1,0 +1,6 @@
+{
+  "name": "Pick For Me",
+  "description": "AI-powered food decision-making assistant that picks one delicious meal and tells you where to get it nearby.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
